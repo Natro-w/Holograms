@@ -1,0 +1,11 @@
+#don't change this
+version: 2
+
+#distance between separate lines
+lines_gap: 0.35
+
+#if hologram packets should be compressed asynchronously
+async_batch: false
+
+#debug logging
+debug: false
