@@ -27,7 +27,14 @@ public class HologramManager {
         if (!file.exists()) {
             plugin.saveResource("holograms.yml", false);
         }
-        hologramConfig = new Config(file, Config.YAML);
+        try {
+            hologramConfig = new Config(file, Config.YAML);
+        } catch (Exception e) {
+            plugin.log("load(): corrupted holograms.yml, recreating");
+            file.delete();
+            plugin.saveResource("holograms.yml", true);
+            hologramConfig = new Config(file, Config.YAML);
+        }
 
         ConfigSection section = hologramConfig.getSection("holograms");
         if (section == null) {
