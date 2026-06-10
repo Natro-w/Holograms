@@ -9,7 +9,7 @@ softdepend: ["PlaceholderAPI"]
 permissions:
   holograms.command:
     description: Allows using /hg command
-    default: op
+    default: true
   holograms.reload:
     description: Allows reloading holograms
-    default: op
+    default: true

@@ -1,0 +1,15 @@
+name: Holograms
+version: 5.0
+api: ["1.0.0"]
+main: ru.Natro.holograms.Holograms
+description: Packet-based holograms plugin with RGB/Rainbow support
+author: Natro
+load: STARTUP
+softdepend: ["PlaceholderAPI"]
+permissions:
+  holograms.command:
+    description: Allows using /hg command
+    default: op
+  holograms.reload:
+    description: Allows reloading holograms
+    default: op

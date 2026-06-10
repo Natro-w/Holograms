@@ -1,11 +1,6 @@
-build/
-target/
-*.class
 *.jar
-*.log
-.DS_Store
-.idea/
-*.iml
-.project
-.settings
 .classpath
+.project
+.settings/
+*.iml
+.idea/
